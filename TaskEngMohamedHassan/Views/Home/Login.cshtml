@@ -1,0 +1,47 @@
+﻿@model User
+<div class="container mt-4 " >
+<div class="card w-50 h-50 rounded shadow-lg">
+    <h2 class="text-center">Login Page</h2>
+   <form asp-action="Login" method="post">
+      <div class="mb-4">
+     <label asp-for="Name" class="form-label"> Enter  Name</label>
+     <input  asp-for="Name" class="form-control" placeholder="Enter Your Name" />
+     <span asp-validation-for="Name" class="text-danger"></span>
+      </div>
+      <div class="mb-4">
+     <label asp-for="Password" class="form-label"> Enter  Password</label>
+        <input asp-for="Password" class="form-control" placeholder="Enter Your Password" />
+     <span asp-validation-for="Name" class="text-danger"></span>
+      </div>
+      <div class="mb-4">
+     <label  class="form-check-inline"> </label>
+     <h6 class="fw-bold">Selec Gender</h6> <br />
+     <label class="form-check-label">Female</label>
+        <input asp-for="Gender" type="radio" value="0" />
+       <span asp-validation-for="Gender" class="text-danger"></span>
+      </div>
+      <div class="mb-4">
+     <label  class="form-check-inline"> </label>
+                <label class="form-check-label">Male</label>
+        <input asp-for="Gender" type="radio" value="1" />
+       <span asp-validation-for="Gender" class="text-danger"></span>
+      </div>
+      <div class="mb-4">
+     <label  class="form-check-inline"> </label>
+     <h6 class="fw-bold">Selec Role</h6> <br />
+     <label class="form-check-label">Admin</label>
+      <input asp-for="role" type="radio" value="0" />
+       <span asp-validation-for="role" class="text-danger"></span>
+      </div>
+      <div class="mb-4">
+     <label  class="form-check-inline"> </label>
+                <label class="form-check-label">AnyUser</label>
+                <input asp-for="role" type="radio" value="1" />
+       <span asp-validation-for="role" class="text-danger"></span>
+      </div>
+      <din>
+          <button type="submit" class="btn btn-primary w-100" >Login</button>
+      </din>
+   </form>
+</div>
+</div>
